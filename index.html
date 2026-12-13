@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Eventra — Effortless Event Planning & Booking | UI Showcase</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventra | Discover Events, Book Tickets & Plan Better</title>
     <link rel="icon" type="image/x-icon" href="/assets/icon.png">
-    <meta name="description" content="Eventra connects event planners with customers. Discover, book, and manage events seamlessly. Download the app today!">
-    <meta name="keywords" content="event planning, event booking, tickets, events, party planning, event management, UI screens, splash screen">
+    <meta name="description" content="Discover events, connect with organisers, manage bookings and keep your tickets together with Eventra — an event discovery and planning app.">
+    <meta name="keywords" content="Eventra, event discovery, event booking, event planning app, digital event tickets, event organisers, Nigeria events">
     <meta name="author" content="Eventra">
     <meta property="og:title" content="Eventra - Effortless Event Planning & Booking">
     <meta property="og:description" content="Connect with event planners, book tickets, and discover amazing events all in one place.">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="website">\n    <meta property="og:site_name" content="Eventra">\n    <meta property="og:image" content="/assets/app.jpg">\n    <meta name="twitter:title" content="Eventra | Discover Events, Book Tickets & Plan Better">\n    <meta name="twitter:description" content="Discover events, connect with organisers and manage your event plans in one place.">\n    <meta name="twitter:image" content="/assets/app.jpg">
     <meta name="twitter:card" content="summary_large_image">
     
     <!-- Fonts -->
@@ -691,7 +691,65 @@
             margin-top: 1rem;
             border: 1px solid rgba(255,255,255,0.3);
         }
-    </style>
+
+        /* Eventra marketing refresh */
+        :root {
+            color-scheme: light;
+            --eventra-ink: #17152b;
+            --eventra-violet: #6846d8;
+            --eventra-lilac: #a78bfa;
+            --eventra-paper: #fbfaff;
+        }
+        html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+        body { background: var(--eventra-paper); color: var(--eventra-ink); }
+        .navbar { padding-block: .85rem; background: rgba(255,255,255,.88); border-bottom: 1px solid rgba(104,70,216,.09); }
+        .logo { letter-spacing: -.06em; }
+        .hero {
+            min-height: 94vh;
+            gap: clamp(2rem, 5vw, 5rem);
+            background:
+                radial-gradient(ellipse at 80% 15%, rgba(255,255,255,.18), transparent 34%),
+                radial-gradient(ellipse at 5% 95%, rgba(30,18,76,.28), transparent 42%),
+                linear-gradient(125deg, #4931a6 0%, #6846d8 48%, #9a70e8 100%);
+        }
+        .hero-content { max-width: 680px; }
+        .hero-title { font-size: clamp(2.65rem, 5.4vw, 5rem); letter-spacing: -.065em; line-height: 1.04; text-wrap: balance; }
+        .hero-subtitle { max-width: 54ch; line-height: 1.8; }
+        .hero-image img { max-height: min(76vh, 760px); width: auto; object-fit: contain; border: 8px solid rgba(255,255,255,.16); border-radius: 2rem; box-shadow: 0 36px 90px rgba(20,10,60,.35); }
+        .btn-primary, .btn-secondary, .btn-download, .btn-cta { border-radius: 14px; }
+        .btn-primary { color: #4931a6; }
+        .features, .testimonials { padding-block: clamp(4rem, 8vw, 7rem); }
+        .section-title { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.055em; }
+        .section-subtitle { max-width: 60ch; margin-inline: auto; line-height: 1.8; }
+        .feature-card, .testimonial-card, .screen-card { border: 1px solid #ece8f8; box-shadow: 0 14px 40px rgba(45,31,94,.07); }
+        .feature-card { border-radius: 24px; }
+        .feature-card:hover, .screen-card:hover { transform: translateY(-6px); }
+        .feature-icon, .step-number { background: linear-gradient(135deg, #6846d8, #a78bfa); }
+        .how-it-works { background: linear-gradient(180deg, #f5f1ff 0%, #eeebfa 100%); }
+        .ui-gallery { background: #faf8ff; }
+        .screen-card { border-radius: 24px; }
+        .screen-img { min-height: 420px; }
+        .screen-img img { max-height: 500px; }
+        .cta { background: linear-gradient(125deg, #4931a6, #7652dc 58%, #9a70e8); }
+        .footer { background: #17142b; }
+        .menu-toggle { border: 0; background: transparent; color: var(--eventra-ink); padding: .5rem; border-radius: 10px; }
+        a:focus-visible, button:focus-visible { outline: 3px solid #c4b5fd; outline-offset: 4px; }
+        img { height: auto; }
+        @media (max-width: 768px) {
+            .hero { min-height: auto; padding-top: 7rem; text-align: left; align-items: flex-start; }
+            .hero-content { max-width: none; }
+            .hero-title { font-size: clamp(2.5rem, 12vw, 3.6rem); }
+            .hero-image { width: 100%; margin-top: 1rem; }
+            .hero-image img { max-height: 62vh; margin-inline: auto; }
+            .nav-links.active { align-items: stretch; gap: 1rem; padding: 1.25rem 5%; }
+            .nav-links.active a { padding: .45rem 0; }
+            .screen-img { min-height: 340px; }
+            .screens-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+        }
+\n    </style>
 </head>
 <body>
 
@@ -711,7 +769,7 @@
                 <a href="#home">Home</a>
                 <a href="#features">Features</a>
                 <a href="#how-it-works">How It Works</a>
-                <a href="#testimonials">Testimonials</a>
+                <a href="#who-its-for">Who It’s For</a>
                 <a href="#ui-gallery">UI Gallery</a>
                 <a href="#download" class="btn-download">Download App</a>
             </div>
@@ -727,7 +785,7 @@
                 <a href="https://github.com/WTiebebedigha22/Eventra/releases/download/Release/app-release.apk" class="btn-primary" id="downloadBtn" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-android"></i> Download apk
                 </a>
-                <a href="#" class="btn-secondary" id="learnMoreBtn">
+                <a href="#features" class="btn-secondary" id="learnMoreBtn">
                     <i class="fas fa-play"></i> Learn More
                 </a>
             </div>
@@ -799,7 +857,7 @@
             <div class="step">
                 <div class="step-number">1</div>
                 <h3>Download the App</h3>
-                <p>Get Eventra from Google Play Store</p>
+                <p>Install the Android app using the download link below</p>
             </div>
             <div class="step">
                 <div class="step-number">2</div>
@@ -925,41 +983,23 @@
         </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="testimonials" id="testimonials">
-        <h2 class="section-title">What Our Users Say</h2>
-        <p class="section-subtitle">Join thousands of satisfied users</p>
+    <!-- Audience section: product value without fabricated testimonials -->
+    <section class="testimonials" id="who-its-for">
+        <h2 class="section-title">One app. Every side of the event.</h2>
+        <p class="section-subtitle">Eventra brings attendees, organisers and event service providers into one connected experience.</p>
         <div class="testimonials-grid">
-            <div class="testimonial-card">
-                <p class="testimonial-text">"Eventra made planning my birthday party so easy! Found the perfect planner within minutes."</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar">SA</div>
-                    <div>
-                        <div class="testimonial-name">Sarah Adeyemi</div>
-                        <div class="testimonial-role">Event Enthusiast</div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <p class="testimonial-text">"The best event booking app in Nigeria! Seamless experience from discovery to ticket purchase."</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar">MI</div>
-                    <div>
-                        <div class="testimonial-name">Michael Ibrahim</div>
-                        <div class="testimonial-role">Frequent Event Goer</div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-card">
-                <p class="testimonial-text">"As an event planner, Eventra has helped me connect with amazing clients and grow my business."</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar">CO</div>
-                    <div>
-                        <div class="testimonial-name">Chioma Okafor</div>
-                        <div class="testimonial-role">Event Planner</div>
-                    </div>
-                </div>
-            </div>
+            <article class="testimonial-card">
+                <h3>For attendees</h3>
+                <p>Find events, explore the details, keep booking information close and access your digital ticket when it is time to attend.</p>
+            </article>
+            <article class="testimonial-card">
+                <h3>For organisers</h3>
+                <p>Share event information, reach interested audiences and keep event activity and attendee coordination organised.</p>
+            </article>
+            <article class="testimonial-card">
+                <h3>For event professionals</h3>
+                <p>Make it easier for people planning an occasion to discover services and start conversations with providers.</p>
+            </article>
         </div>
     </section>
 
@@ -1012,7 +1052,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2025 Eventra. All rights reserved. | Designed for seamless event planning</p>
+            <p>&copy; 2026 Eventra. All rights reserved.</p>
         </div>
     </footer>
 
@@ -1033,7 +1073,7 @@
         const navLinks = document.getElementById('navLinks');
 
         menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
+            const isOpen = navLinks.classList.toggle('active');\n            menuToggle.setAttribute('aria-expanded', String(isOpen));\n            menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
         });
 
         // Smooth scrolling
